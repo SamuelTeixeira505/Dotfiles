@@ -1,0 +1,137 @@
+* {
+    font-family: "Orbitron";
+    font-size: 13px;
+}
+
+window#waybar {
+    margin-bottom: 80px;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+button {
+    box-shadow: inset 0 -3px transparent;
+    border: none;
+    border-radius: 0;
+}
+
+button:hover {
+    background: inherit;
+    box-shadow: inset 0 -3px #ffffff;
+}
+
+#pulseaudio:hover {
+    background-color: #36342e;
+}
+
+#workspaces {
+    padding: 3px;
+    padding-right: 3px;
+    background-color: rgb(37, 11, 55);
+    margin-left: 5px;
+    border-radius: 8px;
+
+}
+
+#workspaces button {
+    margin: 2px;        
+    border-radius: 8px;
+    background: linear-gradient(
+      90deg,
+        rgb(169, 96, 218) 20%,
+        rgb(127, 82, 186) 60%,
+        rgb(106, 64, 143) 100%
+);
+    border-bottom: none;
+    color: black;
+}
+
+#workspaces button:hover {
+    box-shadow: none;
+}
+
+#workspaces button.active {
+    border-radius: 8px;
+    background: linear-gradient(
+      90deg,
+        rgb(190, 164, 207) 20%,
+        rgb(141, 122, 168) 60%,
+        rgb(125, 107, 141) 100%
+)
+
+}
+
+#workspaces button.urgent {
+    background-color: #eb4d4b;
+}
+
+#clock {
+    color: rgb(174, 173, 171);
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 8px;
+    background-color: rgba(37, 11, 55,0.8);
+}
+
+#network.disconnected {
+    background-color: #f53c3c;
+}
+
+#network {
+    background: linear-gradient(
+      90deg,
+        rgb(169, 96, 218) 20%,
+        rgb(127, 82, 186) 60%,
+        rgb(106, 64, 143) 100%
+);
+    margin-right: 10px;
+    color: #1A0000;
+    border-radius: 8px;
+    padding-right: 10px;
+    padding-left: 10px;
+
+
+}
+
+#pulseaudio {
+    color: #1A0000;
+    border-radius: 8px;
+    padding-right: 10px;
+    padding-left: 10px;
+    background: linear-gradient(
+      90deg,
+        rgb(169, 96, 218) 20%,
+        rgb(127, 82, 186) 60%,
+        rgb(106, 64, 143) 100%
+);
+}
+
+#pulseaudio:hover {
+    background-color: transparent;
+}
+
+#network-audio {
+    background-color: rgb(37, 11, 55);
+    padding: 5px;
+    padding-left: 4px;
+    padding-right: 5px;
+    border-radius: 8px;
+    margin-right: 5px;
+
+}
+
+#tray {
+    background-color: #161717;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: #eb4d4b;
+}
+
